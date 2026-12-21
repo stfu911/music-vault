@@ -125,11 +125,11 @@ export function HifiSetupDrawer({ open, onClose }: HifiSetupDrawerProps) {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-md"
+      className="backdrop-fade fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-md"
       onClick={onClose}
     >
       <div
-        className="relative flex max-h-[88vh] w-full max-w-4xl flex-col overflow-hidden rounded-3xl border border-[#F3ECE1]/14 bg-[#141210] shadow-2xl"
+        className="panel-in relative flex max-h-[88vh] w-full max-w-4xl flex-col overflow-hidden rounded-3xl border border-[#F3ECE1]/14 bg-[#141210] shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between border-b border-[#F3ECE1]/10 px-6 py-4">

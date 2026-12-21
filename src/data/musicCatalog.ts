@@ -100,20 +100,6 @@ export const MUSIC_CATALOG: MusicSite[] = [
     "id": "mv-005"
   },
   {
-    "name": "lucida",
-    "url": "https://lucida.to",
-    "host": "lucida.to",
-    "category": "Lossless & FLAC",
-    "sub": "Audio Ripping Sites",
-    "description": "Amazon Music / Soundcloud / FLAC / AAC / MP3 / Status / Telegram / Discord",
-    "tags": [
-      "Audio Ripping Sites",
-      "FLAC / Lossless"
-    ],
-    "featured": true,
-    "id": "mv-006"
-  },
-  {
     "name": "Mornye",
     "url": "https://desktop.mornye.com",
     "host": "desktop.mornye.com",
@@ -125,7 +111,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": true,
-    "id": "mv-007"
+    "id": "mv-006"
   },
   {
     "name": "New-Team",
@@ -139,7 +125,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": true,
-    "id": "mv-008"
+    "id": "mv-007"
   },
   {
     "name": "Nicotine+",
@@ -153,7 +139,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "P2P Lossless"
     ],
     "featured": true,
-    "id": "mv-009"
+    "id": "mv-008"
   },
   {
     "name": "Orpheus",
@@ -167,7 +153,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": true,
-    "id": "mv-010"
+    "id": "mv-009"
   },
   {
     "name": "Redacted",
@@ -181,7 +167,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": true,
-    "id": "mv-011"
+    "id": "mv-010"
   },
   {
     "name": "⁠cyan-dl",
@@ -195,7 +181,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": true,
-    "id": "mv-012"
+    "id": "mv-011"
   },
   {
     "name": "ArtistGrid",
@@ -208,7 +194,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Sites"
     ],
     "featured": true,
-    "id": "mv-013"
+    "id": "mv-012"
   },
   {
     "name": "Better Lyrics",
@@ -221,7 +207,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "YouTube Music Tools"
     ],
     "featured": true,
-    "id": "mv-014"
+    "id": "mv-013"
   },
   {
     "name": "Exportify",
@@ -234,7 +220,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Playlist Tools"
     ],
     "featured": true,
-    "id": "mv-015"
+    "id": "mv-014"
   },
   {
     "name": "Monochrome",
@@ -248,7 +234,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": true,
-    "id": "mv-016"
+    "id": "mv-015"
   },
   {
     "name": "SoundCloud",
@@ -261,7 +247,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Sites"
     ],
     "featured": true,
-    "id": "mv-017"
+    "id": "mv-016"
   },
   {
     "name": "Spicetify",
@@ -275,7 +261,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Lab"
     ],
     "featured": true,
-    "id": "mv-018"
+    "id": "mv-017"
   },
   {
     "name": "spotgen",
@@ -288,7 +274,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Playlist Tools"
     ],
     "featured": true,
-    "id": "mv-019"
+    "id": "mv-018"
   },
   {
     "name": "YouTube Music",
@@ -301,7 +287,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Sites"
     ],
     "featured": true,
-    "id": "mv-020"
+    "id": "mv-019"
   },
   {
     "name": "⁠Aeri",
@@ -314,7 +300,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Apps"
     ],
     "featured": true,
-    "id": "mv-021"
+    "id": "mv-020"
   },
   {
     "name": "⁠Limusic",
@@ -327,7 +313,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Apps"
     ],
     "featured": true,
-    "id": "mv-022"
+    "id": "mv-021"
   },
   {
     "name": "EverythingMoe",
@@ -340,7 +326,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Media Soundtracks"
     ],
     "featured": true,
-    "id": "mv-023"
+    "id": "mv-022"
   },
   {
     "name": "Khinsider",
@@ -355,21 +341,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "OST"
     ],
     "featured": true,
-    "id": "mv-024"
-  },
-  {
-    "name": "Sitting on Clouds",
-    "url": "https://www.sittingonclouds.net",
-    "host": "sittingonclouds.net",
-    "category": "Anime & Game OST",
-    "sub": "Media Soundtracks",
-    "description": "Anime / Game Soundtracks / Forum / .onion / Discord",
-    "tags": [
-      "Media Soundtracks",
-      "OST"
-    ],
-    "featured": true,
-    "id": "mv-025"
+    "id": "mv-023"
   },
   {
     "name": "Squidify",
@@ -383,7 +355,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "OST"
     ],
     "featured": true,
-    "id": "mv-026"
+    "id": "mv-024"
   },
   {
     "name": "Wotaku",
@@ -396,7 +368,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Media Soundtracks"
     ],
     "featured": true,
-    "id": "mv-027"
+    "id": "mv-025"
   },
   {
     "name": "AccuRadio",
@@ -410,7 +382,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-028"
+    "id": "mv-026"
   },
   {
     "name": "Chillhop",
@@ -424,7 +396,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-029"
+    "id": "mv-027"
   },
   {
     "name": "CityHop",
@@ -438,7 +410,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-030"
+    "id": "mv-028"
   },
   {
     "name": "Drone Zone",
@@ -452,7 +424,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-031"
+    "id": "mv-029"
   },
   {
     "name": "Flow-Fi",
@@ -466,7 +438,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-032"
+    "id": "mv-030"
   },
   {
     "name": "Moodist",
@@ -480,7 +452,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-033"
+    "id": "mv-031"
   },
   {
     "name": "myNoise",
@@ -494,7 +466,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-034"
+    "id": "mv-032"
   },
   {
     "name": "Radio Garden",
@@ -508,7 +480,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-035"
+    "id": "mv-033"
   },
   {
     "name": "RadioParadise",
@@ -522,7 +494,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-036"
+    "id": "mv-034"
   },
   {
     "name": "Rainy Mood",
@@ -537,7 +509,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Lab"
     ],
     "featured": true,
-    "id": "mv-037"
+    "id": "mv-035"
   },
   {
     "name": "⁠Unify.fm",
@@ -551,7 +523,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-038"
+    "id": "mv-036"
   },
   {
     "name": "AIMP",
@@ -565,7 +537,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Lab"
     ],
     "featured": true,
-    "id": "mv-039"
+    "id": "mv-037"
   },
   {
     "name": "Audio Quality Check Guide",
@@ -580,22 +552,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-040"
-  },
-  {
-    "name": "Components",
-    "url": "https://audio-file.org/foobar2000-list-of-components",
-    "host": "audio-file.org",
-    "category": "Players & Hi-Fi Tools",
-    "sub": "Audio Players",
-    "description": "Audio Players hub for lossless audio, streams & music discovery.",
-    "tags": [
-      "Audio Players",
-      "FLAC / Lossless",
-      "Live Stream"
-    ],
-    "featured": true,
-    "id": "mv-041"
+    "id": "mv-038"
   },
   {
     "name": "Cover Search Engine",
@@ -608,7 +565,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Album Artwork"
     ],
     "featured": true,
-    "id": "mv-042"
+    "id": "mv-039"
   },
   {
     "name": "Fakin' The Funk?",
@@ -623,7 +580,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-043"
+    "id": "mv-040"
   },
   {
     "name": "Foobar2000",
@@ -638,7 +595,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-044"
+    "id": "mv-041"
   },
   {
     "name": "iBroadcast",
@@ -653,7 +610,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-045"
+    "id": "mv-042"
   },
   {
     "name": "koel",
@@ -668,7 +625,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-046"
+    "id": "mv-043"
   },
   {
     "name": "LRCLIB",
@@ -681,20 +638,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Karaoke / Synced Lyrics"
     ],
     "featured": true,
-    "id": "mv-047"
-  },
-  {
-    "name": "LyricsTranslate",
-    "url": "https://lyricstranslate.com",
-    "host": "lyricstranslate.com",
-    "category": "Players & Hi-Fi Tools",
-    "sub": "Lyric Sites",
-    "description": "Lyric Translations / Requests",
-    "tags": [
-      "Lyric Sites"
-    ],
-    "featured": true,
-    "id": "mv-048"
+    "id": "mv-044"
   },
   {
     "name": "MP3Tag",
@@ -707,7 +651,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Metadata"
     ],
     "featured": true,
-    "id": "mv-049"
+    "id": "mv-045"
   },
   {
     "name": "MusicBee",
@@ -720,7 +664,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Players"
     ],
     "featured": true,
-    "id": "mv-050"
+    "id": "mv-046"
   },
   {
     "name": "MusicBrainz Picard",
@@ -734,7 +678,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Lab"
     ],
     "featured": true,
-    "id": "mv-051"
+    "id": "mv-047"
   },
   {
     "name": "Navidrome",
@@ -749,7 +693,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-052"
+    "id": "mv-048"
   },
   {
     "name": "Sonic Visualizer",
@@ -764,7 +708,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-053"
+    "id": "mv-049"
   },
   {
     "name": "Spek",
@@ -779,7 +723,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-054"
+    "id": "mv-050"
   },
   {
     "name": "SpotifyArt",
@@ -792,7 +736,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Album Artwork"
     ],
     "featured": true,
-    "id": "mv-055"
+    "id": "mv-051"
   },
   {
     "name": "WACUP",
@@ -805,20 +749,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Players"
     ],
     "featured": true,
-    "id": "mv-056"
-  },
-  {
-    "name": "WatZatSong",
-    "url": "https://www.watzatsong.com/en",
-    "host": "watzatsong.com",
-    "category": "Players & Hi-Fi Tools",
-    "sub": "Song Identification",
-    "description": "Song ID Communities",
-    "tags": [
-      "Song Identification"
-    ],
-    "featured": true,
-    "id": "mv-057"
+    "id": "mv-052"
   },
   {
     "name": "AudioZ",
@@ -831,7 +762,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Plugins"
     ],
     "featured": true,
-    "id": "mv-058"
+    "id": "mv-053"
   },
   {
     "name": "BandLab",
@@ -845,7 +776,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Lab"
     ],
     "featured": true,
-    "id": "mv-059"
+    "id": "mv-054"
   },
   {
     "name": "Dexed",
@@ -858,7 +789,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Plugins"
     ],
     "featured": true,
-    "id": "mv-060"
+    "id": "mv-055"
   },
   {
     "name": "Drumhaus",
@@ -871,7 +802,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Browser Editors / Synths"
     ],
     "featured": true,
-    "id": "mv-061"
+    "id": "mv-056"
   },
   {
     "name": "Free VST Plugins",
@@ -885,20 +816,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Lab"
     ],
     "featured": true,
-    "id": "mv-062"
-  },
-  {
-    "name": "Kits4Beats",
-    "url": "https://kits4beats.com",
-    "host": "kits4beats.com",
-    "category": "AI Stems & Production",
-    "sub": "SFX / Samples",
-    "description": "Samples / Use Ublock / Telegram",
-    "tags": [
-      "SFX / Samples"
-    ],
-    "featured": true,
-    "id": "mv-063"
+    "id": "mv-057"
   },
   {
     "name": "MuseScore",
@@ -911,7 +829,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Sheet Music / Notation"
     ],
     "featured": true,
-    "id": "mv-064"
+    "id": "mv-058"
   },
   {
     "name": "NCS",
@@ -924,7 +842,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Royalty Free Music"
     ],
     "featured": true,
-    "id": "mv-065"
+    "id": "mv-059"
   },
   {
     "name": "Open-Source Audio Plugins",
@@ -938,20 +856,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Lab"
     ],
     "featured": true,
-    "id": "mv-066"
-  },
-  {
-    "name": "OpenMPT",
-    "url": "https://openmpt.org",
-    "host": "openmpt.org",
-    "category": "AI Stems & Production",
-    "sub": "Audio Editors / DAWs",
-    "description": "Music Trackers",
-    "tags": [
-      "Audio Editors / DAWs"
-    ],
-    "featured": true,
-    "id": "mv-067"
+    "id": "mv-060"
   },
   {
     "name": "OrangeFreeSounds",
@@ -964,7 +869,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "SFX / Samples"
     ],
     "featured": true,
-    "id": "mv-068"
+    "id": "mv-061"
   },
   {
     "name": "Reaper",
@@ -979,7 +884,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-069"
+    "id": "mv-062"
   },
   {
     "name": "Surge XT",
@@ -994,7 +899,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Lab"
     ],
     "featured": true,
-    "id": "mv-070"
+    "id": "mv-063"
   },
   {
     "name": "Tenacity",
@@ -1009,7 +914,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-071"
+    "id": "mv-064"
   },
   {
     "name": "Ultimate Vocal Remover 5",
@@ -1024,7 +929,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "AI Stems"
     ],
     "featured": true,
-    "id": "mv-072"
+    "id": "mv-065"
   },
   {
     "name": "Vital",
@@ -1039,7 +944,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-073"
+    "id": "mv-066"
   },
   {
     "name": "Bootleg.fm",
@@ -1052,20 +957,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Concerts / Live Performances"
     ],
     "featured": true,
-    "id": "mv-074"
-  },
-  {
-    "name": "bt.etree",
-    "url": "https://bt.etree.org",
-    "host": "bt.etree.org",
-    "category": "DJ Mixes & Live",
-    "sub": "Concerts / Live Performances",
-    "description": "Concert Recordings / Torrents",
-    "tags": [
-      "Concerts / Live Performances"
-    ],
-    "featured": true,
-    "id": "mv-075"
+    "id": "mv-067"
   },
   {
     "name": "hate5six",
@@ -1078,33 +970,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Concerts / Live Performances"
     ],
     "featured": true,
-    "id": "mv-076"
-  },
-  {
-    "name": "Listen Notes",
-    "url": "https://www.listennotes.com",
-    "host": "listennotes.com",
-    "category": "DJ Mixes & Live",
-    "sub": "Podcast Streaming",
-    "description": "Podcast & Episode Search Engine / Curated Playlists / API",
-    "tags": [
-      "Podcast Streaming"
-    ],
-    "featured": true,
-    "id": "mv-077"
-  },
-  {
-    "name": "MixesDB",
-    "url": "https://www.mixesdb.com",
-    "host": "mixesdb.com",
-    "category": "DJ Mixes & Live",
-    "sub": "DJ Mixes / Livesets",
-    "description": "DJ Mixes / Livesets / Essentials List",
-    "tags": [
-      "DJ Mixes / Livesets"
-    ],
-    "featured": true,
-    "id": "mv-078"
+    "id": "mv-068"
   },
   {
     "name": "NTS Radio",
@@ -1118,7 +984,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-079"
+    "id": "mv-069"
   },
   {
     "name": "Pocket Casts",
@@ -1131,33 +997,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Podcast Streaming"
     ],
     "featured": true,
-    "id": "mv-080"
-  },
-  {
-    "name": "setlist.fm",
-    "url": "https://www.setlist.fm",
-    "host": "setlist.fm",
-    "category": "DJ Mixes & Live",
-    "sub": "Concerts / Live Performances",
-    "description": "Setlist Database",
-    "tags": [
-      "Concerts / Live Performances"
-    ],
-    "featured": true,
-    "id": "mv-081"
-  },
-  {
-    "name": "Tiny Desk Concerts",
-    "url": "https://www.npr.org/series/tiny-desk-concerts",
-    "host": "npr.org",
-    "category": "DJ Mixes & Live",
-    "sub": "Concerts / Live Performances",
-    "description": "Intimate Concerts at NPR Headquarters / YouTube",
-    "tags": [
-      "Concerts / Live Performances"
-    ],
-    "featured": true,
-    "id": "mv-082"
+    "id": "mv-070"
   },
   {
     "name": "⁠The Cat Rave",
@@ -1170,7 +1010,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "DJ Mixes / Livesets"
     ],
     "featured": true,
-    "id": "mv-083"
+    "id": "mv-071"
   },
   {
     "name": "⁠Worldwide FM",
@@ -1184,20 +1024,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": true,
-    "id": "mv-084"
-  },
-  {
-    "name": "AlbumOfTheYear",
-    "url": "https://www.albumoftheyear.org",
-    "host": "albumoftheyear.org",
-    "category": "Discovery & Trackers",
-    "sub": "Curated Recommendations",
-    "description": "Critic & User Ratings / Album Charts",
-    "tags": [
-      "Curated Recommendations"
-    ],
-    "featured": true,
-    "id": "mv-085"
+    "id": "mv-072"
   },
   {
     "name": "AnyDecentMusic",
@@ -1210,7 +1037,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Curated Recommendations"
     ],
     "featured": true,
-    "id": "mv-086"
+    "id": "mv-073"
   },
   {
     "name": "Bandcamp Daily",
@@ -1224,7 +1051,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Lab"
     ],
     "featured": true,
-    "id": "mv-087"
+    "id": "mv-074"
   },
   {
     "name": "cosine.club",
@@ -1237,7 +1064,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Music Discovery"
     ],
     "featured": true,
-    "id": "mv-088"
+    "id": "mv-075"
   },
   {
     "name": "EveryNoise",
@@ -1250,7 +1077,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Music Discovery"
     ],
     "featured": true,
-    "id": "mv-089"
+    "id": "mv-076"
   },
   {
     "name": "Last.fm Stats",
@@ -1263,7 +1090,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Last.fm Tools"
     ],
     "featured": true,
-    "id": "mv-090"
+    "id": "mv-077"
   },
   {
     "name": "OpenScrobbler",
@@ -1276,20 +1103,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Last.fm Tools"
     ],
     "featured": true,
-    "id": "mv-091"
-  },
-  {
-    "name": "RateYourMusic Charts",
-    "url": "https://rateyourmusic.com/charts",
-    "host": "rateyourmusic.com",
-    "category": "Discovery & Trackers",
-    "sub": "Music Discovery",
-    "description": "Customizable Music Discovery Charts / Add Features / Forum",
-    "tags": [
-      "Music Discovery"
-    ],
-    "featured": true,
-    "id": "mv-092"
+    "id": "mv-078"
   },
   {
     "name": "Shfl",
@@ -1302,7 +1116,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Curated Recommendations"
     ],
     "featured": true,
-    "id": "mv-093"
+    "id": "mv-079"
   },
   {
     "name": "The Quietus",
@@ -1315,7 +1129,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Curated Recommendations"
     ],
     "featured": true,
-    "id": "mv-094"
+    "id": "mv-080"
   },
   {
     "name": "⁠bleh",
@@ -1328,7 +1142,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Last.fm Tools"
     ],
     "featured": true,
-    "id": "mv-095"
+    "id": "mv-081"
   },
   {
     "name": "1Techno",
@@ -1341,7 +1155,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Ripping"
     ],
     "featured": false,
-    "id": "mv-096"
+    "id": "mv-082"
   },
   {
     "name": "1Trance",
@@ -1354,7 +1168,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Ripping"
     ],
     "featured": false,
-    "id": "mv-097"
+    "id": "mv-083"
   },
   {
     "name": "aboutdisco",
@@ -1367,7 +1181,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Ripping"
     ],
     "featured": false,
-    "id": "mv-098"
+    "id": "mv-084"
   },
   {
     "name": "AccurateRip",
@@ -1380,7 +1194,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Ripping Tools"
     ],
     "featured": false,
-    "id": "mv-099"
+    "id": "mv-085"
   },
   {
     "name": "AlterPortal",
@@ -1394,7 +1208,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": false,
-    "id": "mv-100"
+    "id": "mv-086"
   },
   {
     "name": "AMP3",
@@ -1407,7 +1221,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Ripping Sites"
     ],
     "featured": false,
-    "id": "mv-101"
+    "id": "mv-087"
   },
   {
     "name": "BurningTheGround",
@@ -1421,7 +1235,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": false,
-    "id": "mv-102"
+    "id": "mv-088"
   },
   {
     "name": "Canna",
@@ -1435,7 +1249,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": false,
-    "id": "mv-103"
+    "id": "mv-089"
   },
   {
     "name": "CannaPower",
@@ -1450,7 +1264,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-104"
+    "id": "mv-090"
   },
   {
     "name": "ccMixter",
@@ -1464,7 +1278,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-105"
+    "id": "mv-091"
   },
   {
     "name": "chucrute com quiabo",
@@ -1477,7 +1291,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Ripping"
     ],
     "featured": false,
-    "id": "mv-106"
+    "id": "mv-092"
   },
   {
     "name": "Classical Music Download",
@@ -1491,7 +1305,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": false,
-    "id": "mv-107"
+    "id": "mv-093"
   },
   {
     "name": "cobalt",
@@ -1504,7 +1318,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Ripping Sites"
     ],
     "featured": false,
-    "id": "mv-108"
+    "id": "mv-094"
   },
   {
     "name": "Cova-Argh!!!!",
@@ -1517,7 +1331,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Ripping"
     ],
     "featured": false,
-    "id": "mv-109"
+    "id": "mv-095"
   },
   {
     "name": "DeadPulpit",
@@ -1532,7 +1346,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-110"
+    "id": "mv-096"
   },
   {
     "name": "DeemixFix",
@@ -1546,7 +1360,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": false,
-    "id": "mv-111"
+    "id": "mv-097"
   },
   {
     "name": "Dez Flight Underground",
@@ -1559,7 +1373,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Ripping"
     ],
     "featured": false,
-    "id": "mv-112"
+    "id": "mv-098"
   },
   {
     "name": "EDMWaves",
@@ -1573,7 +1387,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": false,
-    "id": "mv-113"
+    "id": "mv-099"
   },
   {
     "name": "Ektoplazm",
@@ -1587,7 +1401,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": false,
-    "id": "mv-114"
+    "id": "mv-100"
   },
   {
     "name": "EssentialHouse",
@@ -1600,7 +1414,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Ripping"
     ],
     "featured": false,
-    "id": "mv-115"
+    "id": "mv-101"
   },
   {
     "name": "Ezhevika",
@@ -1613,7 +1427,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Download Sites"
     ],
     "featured": false,
-    "id": "mv-116"
+    "id": "mv-102"
   },
   {
     "name": "F.P.F.T.P.",
@@ -1626,7 +1440,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Ripping"
     ],
     "featured": false,
-    "id": "mv-117"
+    "id": "mv-103"
   },
   {
     "name": "FlacMusic",
@@ -1641,7 +1455,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-118"
+    "id": "mv-104"
   },
   {
     "name": "FlatblackAndClassical",
@@ -1655,7 +1469,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": false,
-    "id": "mv-119"
+    "id": "mv-105"
   },
   {
     "name": "FoggyNotion",
@@ -1669,7 +1483,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": false,
-    "id": "mv-120"
+    "id": "mv-106"
   },
   {
     "name": "FondSound",
@@ -1682,7 +1496,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Ripping"
     ],
     "featured": false,
-    "id": "mv-121"
+    "id": "mv-107"
   },
   {
     "name": "FreeMP3Cloud",
@@ -1697,20 +1511,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-122"
-  },
-  {
-    "name": "Geocities MIDIs",
-    "url": "https://www.midicities.com/GeoCities",
-    "host": "midicities.com",
-    "category": "Lossless & FLAC",
-    "sub": "Download Sites",
-    "description": "MIDI Files",
-    "tags": [
-      "Download Sites"
-    ],
-    "featured": false,
-    "id": "mv-123"
+    "id": "mv-108"
   },
   {
     "name": "GlobalDJMix",
@@ -1723,7 +1524,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Ripping"
     ],
     "featured": false,
-    "id": "mv-124"
+    "id": "mv-109"
   },
   {
     "name": "GloryBeats",
@@ -1738,7 +1539,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-125"
+    "id": "mv-110"
   },
   {
     "name": "Hipstrumentals",
@@ -1751,7 +1552,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Ripping"
     ],
     "featured": false,
-    "id": "mv-126"
+    "id": "mv-111"
   },
   {
     "name": "HQ Hip Hop",
@@ -1765,7 +1566,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": false,
-    "id": "mv-127"
+    "id": "mv-112"
   },
   {
     "name": "inconstant sol",
@@ -1778,7 +1579,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Ripping"
     ],
     "featured": false,
-    "id": "mv-128"
+    "id": "mv-113"
   },
   {
     "name": "Internet Archive",
@@ -1793,7 +1594,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-129"
+    "id": "mv-114"
   },
   {
     "name": "iPlusFree",
@@ -1806,7 +1607,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Download Sites"
     ],
     "featured": false,
-    "id": "mv-130"
+    "id": "mv-115"
   },
   {
     "name": "Jumo-DL",
@@ -1820,7 +1621,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": false,
-    "id": "mv-131"
+    "id": "mv-116"
   },
   {
     "name": "KPopMusicDownload",
@@ -1833,7 +1634,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Ripping"
     ],
     "featured": false,
-    "id": "mv-132"
+    "id": "mv-117"
   },
   {
     "name": "KTI Music",
@@ -1847,7 +1648,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": false,
-    "id": "mv-133"
+    "id": "mv-118"
   },
   {
     "name": "LOA2K",
@@ -1861,7 +1662,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "FLAC / Lossless"
     ],
     "featured": false,
-    "id": "mv-134"
+    "id": "mv-119"
   },
   {
     "name": "Audiomack",
@@ -1874,7 +1675,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Sites"
     ],
     "featured": false,
-    "id": "mv-135"
+    "id": "mv-120"
   },
   {
     "name": "AudionautiX",
@@ -1888,7 +1689,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-136"
+    "id": "mv-121"
   },
   {
     "name": "Audius",
@@ -1901,7 +1702,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Sites"
     ],
     "featured": false,
-    "id": "mv-137"
+    "id": "mv-122"
   },
   {
     "name": "Bandcamp",
@@ -1914,7 +1715,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Sites"
     ],
     "featured": false,
-    "id": "mv-138"
+    "id": "mv-123"
   },
   {
     "name": "BeatBoss",
@@ -1928,7 +1729,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Lab"
     ],
     "featured": false,
-    "id": "mv-139"
+    "id": "mv-124"
   },
   {
     "name": "BetterSoundcloud",
@@ -1941,7 +1742,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Apps"
     ],
     "featured": false,
-    "id": "mv-140"
+    "id": "mv-125"
   },
   {
     "name": "Canvas Downloader",
@@ -1954,7 +1755,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Spotify Tools"
     ],
     "featured": false,
-    "id": "mv-141"
+    "id": "mv-126"
   },
   {
     "name": "Classical Music Only",
@@ -1967,7 +1768,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Streaming"
     ],
     "featured": false,
-    "id": "mv-142"
+    "id": "mv-127"
   },
   {
     "name": "Deezer",
@@ -1981,7 +1782,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Lab"
     ],
     "featured": false,
-    "id": "mv-143"
+    "id": "mv-128"
   },
   {
     "name": "FunkWhale",
@@ -1995,7 +1796,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-144"
+    "id": "mv-129"
   },
   {
     "name": "Hype Machine",
@@ -2008,7 +1809,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Sites"
     ],
     "featured": false,
-    "id": "mv-145"
+    "id": "mv-130"
   },
   {
     "name": "Jamendo",
@@ -2021,7 +1822,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Streaming"
     ],
     "featured": false,
-    "id": "mv-146"
+    "id": "mv-131"
   },
   {
     "name": "JioSaavn",
@@ -2034,7 +1835,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Sites"
     ],
     "featured": false,
-    "id": "mv-147"
+    "id": "mv-132"
   },
   {
     "name": "Keygen Music",
@@ -2047,7 +1848,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Streaming"
     ],
     "featured": false,
-    "id": "mv-148"
+    "id": "mv-133"
   },
   {
     "name": "Kira",
@@ -2061,7 +1862,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Lab"
     ],
     "featured": false,
-    "id": "mv-149"
+    "id": "mv-134"
   },
   {
     "name": "ListenByLabel",
@@ -2074,7 +1875,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Spotify Tools"
     ],
     "featured": false,
-    "id": "mv-150"
+    "id": "mv-135"
   },
   {
     "name": "LoaderSpot",
@@ -2087,7 +1888,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Spotify Tools"
     ],
     "featured": false,
-    "id": "mv-151"
+    "id": "mv-136"
   },
   {
     "name": "Lofi",
@@ -2101,7 +1902,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-152"
+    "id": "mv-137"
   },
   {
     "name": "Mirlo",
@@ -2114,7 +1915,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Sites"
     ],
     "featured": false,
-    "id": "mv-153"
+    "id": "mv-138"
   },
   {
     "name": "MixtapeMonkey",
@@ -2127,7 +1928,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Streaming"
     ],
     "featured": false,
-    "id": "mv-154"
+    "id": "mv-139"
   },
   {
     "name": "Mixupload",
@@ -2140,7 +1941,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Sites"
     ],
     "featured": false,
-    "id": "mv-155"
+    "id": "mv-140"
   },
   {
     "name": "MTV REWIND",
@@ -2153,7 +1954,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Sites"
     ],
     "featured": false,
-    "id": "mv-156"
+    "id": "mv-141"
   },
   {
     "name": "Muffon",
@@ -2167,7 +1968,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-157"
+    "id": "mv-142"
   },
   {
     "name": "New Age Music",
@@ -2180,7 +1981,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Streaming"
     ],
     "featured": false,
-    "id": "mv-158"
+    "id": "mv-143"
   },
   {
     "name": "Nuclear",
@@ -2194,7 +1995,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-159"
+    "id": "mv-144"
   },
   {
     "name": "Openwhyd",
@@ -2207,7 +2008,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Sites"
     ],
     "featured": false,
-    "id": "mv-160"
+    "id": "mv-145"
   },
   {
     "name": "Opslagify",
@@ -2220,7 +2021,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Spotify Tools"
     ],
     "featured": false,
-    "id": "mv-161"
+    "id": "mv-146"
   },
   {
     "name": "Pandora",
@@ -2233,7 +2034,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Sites"
     ],
     "featured": false,
-    "id": "mv-162"
+    "id": "mv-147"
   },
   {
     "name": "Pear Desktop",
@@ -2246,7 +2047,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Apps"
     ],
     "featured": false,
-    "id": "mv-163"
+    "id": "mv-148"
   },
   {
     "name": "Playlist Hospital",
@@ -2259,7 +2060,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Playlist Tools"
     ],
     "featured": false,
-    "id": "mv-164"
+    "id": "mv-149"
   },
   {
     "name": "Playlist Randomizer",
@@ -2272,7 +2073,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Playlist Tools"
     ],
     "featured": false,
-    "id": "mv-165"
+    "id": "mv-150"
   },
   {
     "name": "Playlister",
@@ -2285,7 +2086,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Playlist Tools"
     ],
     "featured": false,
-    "id": "mv-166"
+    "id": "mv-151"
   },
   {
     "name": "Playlistor",
@@ -2298,7 +2099,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Playlist Tools"
     ],
     "featured": false,
-    "id": "mv-167"
+    "id": "mv-152"
   },
   {
     "name": "pulse",
@@ -2311,7 +2112,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Apps"
     ],
     "featured": false,
-    "id": "mv-168"
+    "id": "mv-153"
   },
   {
     "name": "Random Music Generator",
@@ -2324,7 +2125,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Spotify Tools"
     ],
     "featured": false,
-    "id": "mv-169"
+    "id": "mv-154"
   },
   {
     "name": "Share Liked Songs",
@@ -2337,7 +2138,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Playlist Tools"
     ],
     "featured": false,
-    "id": "mv-170"
+    "id": "mv-155"
   },
   {
     "name": "Sonora",
@@ -2351,7 +2152,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-171"
+    "id": "mv-156"
   },
   {
     "name": "Sort Your Music",
@@ -2364,7 +2165,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Playlist Tools"
     ],
     "featured": false,
-    "id": "mv-172"
+    "id": "mv-157"
   },
   {
     "name": "Spoqify",
@@ -2377,7 +2178,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Playlist Tools"
     ],
     "featured": false,
-    "id": "mv-173"
+    "id": "mv-158"
   },
   {
     "name": "Spot Transfer",
@@ -2390,7 +2191,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "YouTube Music Tools"
     ],
     "featured": false,
-    "id": "mv-174"
+    "id": "mv-159"
   },
   {
     "name": "Spotify",
@@ -2403,7 +2204,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Sites"
     ],
     "featured": false,
-    "id": "mv-175"
+    "id": "mv-160"
   },
   {
     "name": "Spotify Dedup",
@@ -2416,7 +2217,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Playlist Tools"
     ],
     "featured": false,
-    "id": "mv-176"
+    "id": "mv-161"
   },
   {
     "name": "Spotify Playlist Archive",
@@ -2429,7 +2230,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Playlist Tools"
     ],
     "featured": false,
-    "id": "mv-177"
+    "id": "mv-162"
   },
   {
     "name": "The 120 Minutes Archive",
@@ -2442,7 +2243,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Streaming Sites"
     ],
     "featured": false,
-    "id": "mv-178"
+    "id": "mv-163"
   },
   {
     "name": "The Urban Emporium",
@@ -2455,7 +2256,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Genre Specific Streaming"
     ],
     "featured": false,
-    "id": "mv-179"
+    "id": "mv-164"
   },
   {
     "name": "Themesong",
@@ -2468,7 +2269,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "YouTube Music Tools"
     ],
     "featured": false,
-    "id": "mv-180"
+    "id": "mv-165"
   },
   {
     "name": "Tierify",
@@ -2481,7 +2282,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Spotify Tools"
     ],
     "featured": false,
-    "id": "mv-181"
+    "id": "mv-166"
   },
   {
     "name": "Trikatuka",
@@ -2494,7 +2295,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Spotify Tools"
     ],
     "featured": false,
-    "id": "mv-182"
+    "id": "mv-167"
   },
   {
     "name": "AniPlaylist",
@@ -2508,7 +2309,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "OST"
     ],
     "featured": false,
-    "id": "mv-183"
+    "id": "mv-168"
   },
   {
     "name": "Chip Player JS",
@@ -2522,7 +2323,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "OST"
     ],
     "featured": false,
-    "id": "mv-184"
+    "id": "mv-169"
   },
   {
     "name": "Cirrus Retro",
@@ -2536,7 +2337,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "OST"
     ],
     "featured": false,
-    "id": "mv-185"
+    "id": "mv-170"
   },
   {
     "name": "exotica",
@@ -2550,7 +2351,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "OST"
     ],
     "featured": false,
-    "id": "mv-186"
+    "id": "mv-171"
   },
   {
     "name": "GTA Music",
@@ -2564,7 +2365,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-187"
+    "id": "mv-172"
   },
   {
     "name": "HVSC",
@@ -2577,7 +2378,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Game Soundtracks"
     ],
     "featured": false,
-    "id": "mv-188"
+    "id": "mv-173"
   },
   {
     "name": "JetSetRadio",
@@ -2592,7 +2393,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-189"
+    "id": "mv-174"
   },
   {
     "name": "joshw",
@@ -2606,7 +2407,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "OST"
     ],
     "featured": false,
-    "id": "mv-190"
+    "id": "mv-175"
   },
   {
     "name": "KDramaOST",
@@ -2620,7 +2421,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "OST"
     ],
     "featured": false,
-    "id": "mv-191"
+    "id": "mv-176"
   },
   {
     "name": "NSF j",
@@ -2633,7 +2434,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Game Soundtracks"
     ],
     "featured": false,
-    "id": "mv-192"
+    "id": "mv-177"
   },
   {
     "name": "Rainwave",
@@ -2648,7 +2449,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "OST"
     ],
     "featured": false,
-    "id": "mv-193"
+    "id": "mv-178"
   },
   {
     "name": "RenovationRecords",
@@ -2662,7 +2463,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "OST"
     ],
     "featured": false,
-    "id": "mv-194"
+    "id": "mv-179"
   },
   {
     "name": "RetroTracks",
@@ -2676,7 +2477,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "OST"
     ],
     "featured": false,
-    "id": "mv-195"
+    "id": "mv-180"
   },
   {
     "name": "RPGGamers Radio",
@@ -2691,7 +2492,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-196"
+    "id": "mv-181"
   },
   {
     "name": "The 16-bit Audiophile Project",
@@ -2706,7 +2507,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "OST"
     ],
     "featured": false,
-    "id": "mv-197"
+    "id": "mv-182"
   },
   {
     "name": "VGMPF",
@@ -2720,7 +2521,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "OST"
     ],
     "featured": false,
-    "id": "mv-198"
+    "id": "mv-183"
   },
   {
     "name": "VGMRadio",
@@ -2735,7 +2536,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-199"
+    "id": "mv-184"
   },
   {
     "name": "VGMRips",
@@ -2749,7 +2550,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "OST"
     ],
     "featured": false,
-    "id": "mv-200"
+    "id": "mv-185"
   },
   {
     "name": "VIP VGM",
@@ -2764,7 +2565,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-201"
+    "id": "mv-186"
   },
   {
     "name": "Zophar's Domain",
@@ -2779,7 +2580,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "OST"
     ],
     "featured": false,
-    "id": "mv-202"
+    "id": "mv-187"
   },
   {
     "name": "⁠8Beats",
@@ -2794,7 +2595,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-203"
+    "id": "mv-188"
   },
   {
     "name": "⁠CVGM",
@@ -2809,7 +2610,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-204"
+    "id": "mv-189"
   },
   {
     "name": "⁠Internet Checkpoint",
@@ -2824,7 +2625,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Audio Lab"
     ],
     "featured": false,
-    "id": "mv-205"
+    "id": "mv-190"
   },
   {
     "name": "⁠OC Remix",
@@ -2838,7 +2639,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "OST"
     ],
     "featured": false,
-    "id": "mv-206"
+    "id": "mv-191"
   },
   {
     "name": "Ambicular",
@@ -2852,7 +2653,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-207"
+    "id": "mv-192"
   },
   {
     "name": "Ambie",
@@ -2866,7 +2667,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-208"
+    "id": "mv-193"
   },
   {
     "name": "Ambient Mixer",
@@ -2880,7 +2681,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-209"
+    "id": "mv-194"
   },
   {
     "name": "Ambient Modern",
@@ -2894,7 +2695,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-210"
+    "id": "mv-195"
   },
   {
     "name": "ambiphone",
@@ -2908,7 +2709,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-211"
+    "id": "mv-196"
   },
   {
     "name": "Audiophile",
@@ -2922,7 +2723,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-212"
+    "id": "mv-197"
   },
   {
     "name": "Campus FM",
@@ -2936,7 +2737,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-213"
+    "id": "mv-198"
   },
   {
     "name": "CanvasCycle",
@@ -2950,7 +2751,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-214"
+    "id": "mv-199"
   },
   {
     "name": "Click Bath",
@@ -2964,7 +2765,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-215"
+    "id": "mv-200"
   },
   {
     "name": "Coding Cat",
@@ -2978,7 +2779,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-216"
+    "id": "mv-201"
   },
   {
     "name": "CoreRadio",
@@ -2992,7 +2793,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-217"
+    "id": "mv-202"
   },
   {
     "name": "Daft Punk Cafe",
@@ -3006,7 +2807,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-218"
+    "id": "mv-203"
   },
   {
     "name": "deepcut.fm",
@@ -3019,7 +2820,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Internet Radio"
     ],
     "featured": false,
-    "id": "mv-219"
+    "id": "mv-204"
   },
   {
     "name": "DevTunes FM",
@@ -3033,7 +2834,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-220"
+    "id": "mv-205"
   },
   {
     "name": "Di.fm",
@@ -3047,7 +2848,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-221"
+    "id": "mv-206"
   },
   {
     "name": "FlowTunes",
@@ -3061,7 +2862,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-222"
+    "id": "mv-207"
   },
   {
     "name": "FreeCodeCamp",
@@ -3075,7 +2876,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-223"
+    "id": "mv-208"
   },
   {
     "name": "Generative.fm",
@@ -3089,7 +2890,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-224"
+    "id": "mv-209"
   },
   {
     "name": "HaloMe",
@@ -3102,7 +2903,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Ambient / Relaxation"
     ],
     "featured": false,
-    "id": "mv-225"
+    "id": "mv-210"
   },
   {
     "name": "HollowEarthRadio",
@@ -3116,7 +2917,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-226"
+    "id": "mv-211"
   },
   {
     "name": "Homesick",
@@ -3130,7 +2931,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-227"
+    "id": "mv-212"
   },
   {
     "name": "ilovemusic",
@@ -3144,7 +2945,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-228"
+    "id": "mv-213"
   },
   {
     "name": "imissmycafe",
@@ -3158,7 +2959,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-229"
+    "id": "mv-214"
   },
   {
     "name": "IMissTheOffice",
@@ -3172,7 +2973,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-230"
+    "id": "mv-215"
   },
   {
     "name": "Internet-Radio",
@@ -3186,7 +2987,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-231"
+    "id": "mv-216"
   },
   {
     "name": "KWSX Radio",
@@ -3200,7 +3001,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-232"
+    "id": "mv-217"
   },
   {
     "name": "LISTEN.moe",
@@ -3214,7 +3015,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-233"
+    "id": "mv-218"
   },
   {
     "name": "LiveOnlineRadio",
@@ -3228,7 +3029,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-234"
+    "id": "mv-219"
   },
   {
     "name": "Lofi and Games",
@@ -3243,7 +3044,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-235"
+    "id": "mv-220"
   },
   {
     "name": "Lofi Club",
@@ -3257,7 +3058,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-236"
+    "id": "mv-221"
   },
   {
     "name": "Lofi Generator",
@@ -3271,7 +3072,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-237"
+    "id": "mv-222"
   },
   {
     "name": "lofi-player",
@@ -3285,7 +3086,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-238"
+    "id": "mv-223"
   },
   {
     "name": "LofiCafe",
@@ -3299,7 +3100,7 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-239"
+    "id": "mv-224"
   },
   {
     "name": "Lofizen",
@@ -3313,6 +3114,6 @@ export const MUSIC_CATALOG: MusicSite[] = [
       "Live Stream"
     ],
     "featured": false,
-    "id": "mv-240"
+    "id": "mv-225"
   }
 ];

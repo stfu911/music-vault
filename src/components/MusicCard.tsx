@@ -1,15 +1,17 @@
-import { useEffect, useRef, useState } from 'react';
+import { useState } from 'react';
 import {
   ArrowSquareOut,
   BookmarkSimple,
   Eye,
   Star,
   VinylRecord,
+  Waveform,
 } from '@phosphor-icons/react';
 import type { MusicSite } from '../data/musicCatalog';
 
 interface MusicCardProps {
   site: MusicSite;
+  index: number;
   isSaved: boolean;
   onToggleSave: (id: string) => void;
   onPreview: (site: MusicSite) => void;
@@ -26,95 +28,90 @@ const CAT_ACCENTS: Record<string, string> = {
   'Discovery & Trackers': '#2DD4BF',
 };
 
-export function MusicCard({ site, isSaved, onToggleSave, onPreview }: MusicCardProps) {
-  const cardRef = useRef<HTMLDivElement | null>(null);
-  const [inView, setInView] = useState(false);
-  const [iframeReady, setIframeReady] = useState(false);
-
-  useEffect(() => {
-    const el = cardRef.current;
-    if (!el) return;
-    const obs = new IntersectionObserver(
-      (entries) => {
-        if (entries[0]?.isIntersecting) {
-          setInView(true);
-          obs.disconnect();
-        }
-      },
-      { rootMargin: '180px' }
-    );
-    obs.observe(el);
-    return () => obs.disconnect();
-  }, []);
+export function MusicCard({ site, index, isSaved, onToggleSave, onPreview }: MusicCardProps) {
+  const [iconError, setIconError] = useState(false);
 
   const accent = CAT_ACCENTS[site.category] ?? '#E89B3C';
-  const proxyUrl = `/api/proxy?url=${encodeURIComponent(site.url)}`;
+  const faviconUrl = `https://www.google.com/s2/favicons?domain=${encodeURIComponent(site.host)}&sz=128`;
+  const staggerMs = Math.min((index % 12) * 28, 320);
 
   return (
     <article
-      ref={cardRef}
-      className="hifi-card group flex flex-col overflow-hidden rounded-2xl"
+      className="hifi-card card-reveal group flex flex-col overflow-hidden rounded-2xl"
+      style={{ animationDelay: `${staggerMs}ms` }}
     >
-      {/* Live Website Interface Preview Window */}
+      {/* Tactile Analog Studio Deck Header (Zero broken iframes, instant 60fps) */}
       <div
         onClick={() => onPreview(site)}
-        className="relative h-44 w-full cursor-pointer overflow-hidden border-b border-[#F3ECE1]/8 bg-[#100E0D]"
+        className="relative flex h-36 w-full cursor-pointer flex-col justify-between overflow-hidden border-b border-[#F3ECE1]/8 p-3.5"
+        style={{
+          background: `radial-gradient(circle at 82% 20%, ${accent}24 0%, rgba(16,14,12,0.55) 62%, rgba(13,12,11,0.92) 100%)`,
+        }}
       >
-        {/* Subtle vinyl sleeve fallback behind iframe */}
+        {/* Subtle vinyl groove ring decoration */}
         <div
-          className="absolute inset-0 flex flex-col items-center justify-center p-4 text-center"
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full border border-[#F3ECE1]/8 opacity-40 transition-transform duration-500 ease-out group-hover:scale-110 group-hover:rotate-45"
           style={{
-            background: `radial-gradient(circle at 50% 35%, ${accent}1F 0%, #100E0D 72%)`,
+            background:
+              'repeating-radial-gradient(circle at center, transparent 0px, transparent 5px, rgba(243,236,225,0.04) 6px)',
           }}
-        >
-          <VinylRecord
-            size={36}
-            weight="duotone"
-            style={{ color: accent }}
-            className="opacity-75"
-          />
-          <span className="mt-2 font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#9E9589]">
-            {site.host}
-          </span>
-        </div>
+        />
 
-        {/* Static sandboxed live preview (zero JS redirects / zero console errors) */}
-        {inView && (
-          <iframe
-            src={proxyUrl}
-            title={`${site.name} live preview`}
-            loading="lazy"
-            sandbox=""
-            onLoad={() => setIframeReady(true)}
-            className={`pointer-events-none absolute left-0 top-0 h-[480px] w-[1280px] origin-top-left border-0 bg-white transition-opacity duration-300 ${
-              iframeReady ? 'opacity-95 group-hover:opacity-100' : 'opacity-0'
-            }`}
-            style={{ transform: 'scale(0.305)' }}
-          />
-        )}
-
-        {/* Top badges */}
-        <div className="pointer-events-none absolute inset-x-2.5 top-2.5 flex items-center justify-between gap-2">
+        {/* Top Row: Category + Top Pick */}
+        <div className="relative z-10 flex items-center justify-between gap-2">
           <span
-            className="font-mono-tech rounded-md border border-black/40 bg-[#0D0C0B]/85 px-2 py-0.5 text-[10px] font-medium uppercase tracking-wider backdrop-blur-md"
+            className="font-mono-tech inline-flex items-center gap-1.5 rounded-md border border-[#F3ECE1]/10 bg-[#0D0C0B]/80 px-2 py-0.5 text-[10px] font-medium uppercase tracking-wider backdrop-blur-md"
             style={{ color: accent }}
           >
+            <span
+              className="h-1.5 w-1.5 rounded-full"
+              style={{ backgroundColor: accent }}
+            />
             {site.category}
           </span>
 
-          {site.featured && (
-            <span className="inline-flex items-center gap-1 rounded-md border border-[#E89B3C]/40 bg-[#0D0C0B]/85 px-1.5 py-0.5 font-mono-tech text-[10px] font-semibold text-[#E89B3C] backdrop-blur-md">
+          {site.featured ? (
+            <span className="inline-flex items-center gap-1 rounded-md border border-[#E89B3C]/40 bg-[#0D0C0B]/80 px-1.5 py-0.5 font-mono-tech text-[10px] font-semibold text-[#E89B3C] backdrop-blur-md">
               <Star size={11} weight="fill" />
               TOP PICK
+            </span>
+          ) : (
+            <span className="inline-flex items-center gap-1 rounded-md border border-[#34D399]/25 bg-[#0D0C0B]/75 px-1.5 py-0.5 font-mono-tech text-[9px] font-medium text-[#34D399]">
+              LIVE 200
             </span>
           )}
         </div>
 
-        {/* Hover overlay CTA */}
-        <div className="absolute inset-0 flex items-end justify-end bg-gradient-to-t from-[#0D0C0B]/85 via-transparent to-transparent p-2.5 opacity-0 transition-opacity duration-200 group-hover:opacity-100">
-          <span className="inline-flex items-center gap-1.5 rounded-lg border border-[#F3ECE1]/20 bg-[#141210]/90 px-2.5 py-1 font-mono-tech text-[10px] font-medium uppercase tracking-wider text-[#F3ECE1] backdrop-blur-md">
-            <Eye size={13} />
-            Live Preview
+        {/* Center/Bottom Deck Identity */}
+        <div className="relative z-10 flex items-end justify-between gap-3">
+          <div className="flex min-w-0 items-center gap-3">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-[#F3ECE1]/14 bg-[#0D0C0B]/90 shadow-lg transition-transform duration-300 ease-out group-hover:scale-105">
+              {!iconError ? (
+                <img
+                  src={faviconUrl}
+                  alt=""
+                  loading="lazy"
+                  onError={() => setIconError(true)}
+                  className="h-7 w-7 rounded object-contain"
+                />
+              ) : (
+                <VinylRecord size={24} weight="duotone" style={{ color: accent }} />
+              )}
+            </div>
+            <div className="min-w-0">
+              <h3 className="truncate text-[15px] font-semibold text-[#F3ECE1] transition-colors group-hover:text-[#E89B3C]">
+                {site.name}
+              </h3>
+              <p className="font-mono-tech truncate text-[11px] text-[#9E9589]">
+                {site.host}
+              </p>
+            </div>
+          </div>
+
+          <span className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-[#F3ECE1]/14 bg-[#141210]/90 px-2 py-1 font-mono-tech text-[10px] font-medium text-[#E6DFD3] opacity-80 transition duration-200 group-hover:border-[#E89B3C]/50 group-hover:text-[#E89B3C] group-hover:opacity-100">
+            <Waveform size={12} />
+            Live
           </span>
         </div>
       </div>
@@ -123,30 +120,21 @@ export function MusicCard({ site, isSaved, onToggleSave, onPreview }: MusicCardP
       <div className="flex flex-1 flex-col justify-between p-4">
         <div>
           <div className="flex items-start justify-between gap-2">
-            <div className="min-w-0">
-              <h3 className="truncate text-[15px] font-semibold text-[#F3ECE1] group-hover:text-[#E89B3C]">
-                {site.name}
-              </h3>
-              <p className="font-mono-tech mt-0.5 truncate text-[11px] text-[#756E65]">
-                {site.host}
-              </p>
-            </div>
+            <p className="line-clamp-2 text-xs leading-relaxed text-[#B8AFA3]">
+              {site.description}
+            </p>
             <button
               onClick={() => onToggleSave(site.id)}
-              title={isSaved ? 'Remove bookmark' : 'Save to crate'}
-              className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border transition ${
+              title={isSaved ? 'Remove from crate' : 'Save to crate'}
+              className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border transition duration-200 active:scale-90 ${
                 isSaved
-                  ? 'border-[#E89B3C]/50 bg-[#E89B3C]/15 text-[#E89B3C]'
-                  : 'border-[#F3ECE1]/10 bg-[#1A1714] text-[#9E9589] hover:border-[#F3ECE1]/25 hover:text-[#F3ECE1]'
+                  ? 'border-[#E89B3C]/50 bg-[#E89B3C]/18 text-[#E89B3C]'
+                  : 'border-[#F3ECE1]/10 bg-[#1A1714]/80 text-[#9E9589] hover:border-[#F3ECE1]/25 hover:text-[#F3ECE1]'
               }`}
             >
               <BookmarkSimple size={15} weight={isSaved ? 'fill' : 'regular'} />
             </button>
           </div>
-
-          <p className="mt-2.5 line-clamp-2 text-xs leading-relaxed text-[#ABA296]">
-            {site.description}
-          </p>
         </div>
 
         <div className="mt-3.5">
@@ -155,7 +143,7 @@ export function MusicCard({ site, isSaved, onToggleSave, onPreview }: MusicCardP
             {site.tags.map((tag) => (
               <span
                 key={tag}
-                className="font-mono-tech rounded bg-[#F3ECE1]/6 px-1.5 py-0.5 text-[10px] text-[#B8AFA3]"
+                className="font-mono-tech rounded-md border border-[#F3ECE1]/6 bg-[#F3ECE1]/6 px-1.5 py-0.5 text-[10px] text-[#B8AFA3]"
               >
                 {tag}
               </span>
@@ -166,7 +154,7 @@ export function MusicCard({ site, isSaved, onToggleSave, onPreview }: MusicCardP
           <div className="flex items-center gap-2 border-t border-[#F3ECE1]/8 pt-3">
             <button
               onClick={() => onPreview(site)}
-              className="flex flex-1 items-center justify-center gap-1.5 rounded-xl border border-[#F3ECE1]/12 bg-[#1D1A17] px-3 py-2 text-xs font-medium text-[#E6DFD3] transition hover:border-[#E89B3C]/40 hover:bg-[#24201C]"
+              className="flex flex-1 items-center justify-center gap-1.5 rounded-xl border border-[#F3ECE1]/12 bg-[#1D1A17]/90 px-3 py-2 text-xs font-medium text-[#E6DFD3] transition duration-200 hover:border-[#E89B3C]/45 hover:bg-[#26221D] active:scale-[0.98]"
             >
               <Eye size={14} />
               Preview
@@ -175,7 +163,7 @@ export function MusicCard({ site, isSaved, onToggleSave, onPreview }: MusicCardP
               href={site.url}
               target="_blank"
               rel="noreferrer"
-              className="flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-[#E89B3C] px-3 py-2 text-xs font-semibold text-[#0D0C0B] transition hover:bg-[#F3AC52]"
+              className="flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-[#E89B3C] px-3 py-2 text-xs font-semibold text-[#0D0C0B] transition duration-200 hover:bg-[#F3AC52] active:scale-[0.98]"
             >
               Visit
               <ArrowSquareOut size={14} weight="bold" />

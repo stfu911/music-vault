@@ -469,10 +469,11 @@ export default function App() {
           </div>
         ) : (
           <section className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {displayed.map((site) => (
+            {displayed.map((site, idx) => (
               <MusicCard
                 key={site.id}
                 site={site}
+                index={idx}
                 isSaved={savedIds.includes(site.id)}
                 onToggleSave={toggleSave}
                 onPreview={setPreviewSite}

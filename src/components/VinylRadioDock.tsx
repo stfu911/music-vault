@@ -92,7 +92,7 @@ export function VinylRadioDock() {
 
       {/* Station Selector Popover */}
       {drawerOpen && (
-        <div className="fixed bottom-[86px] left-1/2 z-50 w-[min(94vw,540px)] -translate-x-1/2 rounded-2xl border border-[#F3ECE1]/12 bg-[#161412]/96 p-3 shadow-2xl backdrop-blur-xl">
+        <div className="panel-in fixed bottom-[86px] left-1/2 z-50 w-[min(94vw,540px)] -translate-x-1/2 rounded-2xl border border-[#F3ECE1]/14 bg-[#161412]/96 p-3 shadow-2xl backdrop-blur-xl">
           <div className="mb-2 flex items-center justify-between px-2">
             <div className="flex items-center gap-2">
               <Radio size={15} weight="duotone" className="text-[#E89B3C]" />
