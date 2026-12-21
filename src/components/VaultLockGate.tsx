@@ -21,7 +21,7 @@ interface VaultLockGateProps {
 }
 
 const VALID_POST_REGEX =
-  /^https?:\/\/(www\.)?(x\.com|twitter\.com)\/forhanix\/status\/\d+/i;
+  /^https?:\/\/(www\.)?(x\.com|twitter\.com)\/(forhanix|itsawful911)\/status\/\d+/i;
 
 export function VaultLockGate({
   totalSites,
@@ -31,19 +31,20 @@ export function VaultLockGate({
   onToggleAudio,
   onToggleVideo,
 }: VaultLockGateProps) {
-  const [followed, setFollowed] = useState(false);
+  const [followedForhanix, setFollowedForhanix] = useState(false);
+  const [followedAwful, setFollowedAwful] = useState(false);
   const [postUrl, setPostUrl] = useState('');
   const [error, setError] = useState('');
 
   const handleUnlock = (e: React.FormEvent) => {
     e.preventDefault();
-    if (!followed) {
-      setError('Step 1: Follow @Forhanix on X first.');
+    if (!followedForhanix || !followedAwful) {
+      setError('Step 1: Follow both @Forhanix and @itsawful911 on X first.');
       return;
     }
     const trimmed = postUrl.trim();
     if (!VALID_POST_REGEX.test(trimmed)) {
-      setError('Paste any valid @Forhanix post link (https://x.com/Forhanix/status/...).');
+      setError('Paste a valid @itsawful911 or @Forhanix post link (https://x.com/.../status/...).');
       return;
     }
     setError('');
@@ -87,53 +88,92 @@ export function VaultLockGate({
           AI stem splitters, and a built-in 24/7 underground vinyl radio deck.
         </p>
 
-        {/* Step 1: Follow @Forhanix */}
-        <div className="mt-6 rounded-2xl border border-[#F3ECE1]/10 bg-[#1B1815] p-4">
-          <div className="flex items-center justify-between gap-3">
-            <div className="flex items-center gap-3">
-              <img
-                src="/forhanix-avatar.jpg"
-                alt="@Forhanix"
-                className="h-11 w-11 rounded-full border border-[#E89B3C]/40 object-cover"
-              />
-              <div>
-                <div className="flex items-center gap-1.5">
-                  <span className="font-mono-tech text-[10px] uppercase tracking-wider text-[#9E9589]">
-                    STEP 01
-                  </span>
-                  {followed && (
-                    <CheckCircle size={14} weight="fill" className="text-[#34D399]" />
-                  )}
+        {/* Step 1: Follow @Forhanix & @itsawful911 */}
+        <div className="mt-6 space-y-2.5">
+          <div className="rounded-2xl border border-[#F3ECE1]/10 bg-[#1B1815]/90 p-3.5">
+            <div className="flex items-center justify-between gap-3">
+              <div className="flex items-center gap-3">
+                <img
+                  src="/forhanix-avatar.jpg"
+                  alt="@Forhanix"
+                  className="h-10 w-10 rounded-full border border-[#E89B3C]/40 object-cover"
+                />
+                <div>
+                  <div className="flex items-center gap-1.5">
+                    <span className="font-mono-tech text-[10px] uppercase tracking-wider text-[#9E9589]">
+                      STEP 01A
+                    </span>
+                    {followedForhanix && (
+                      <CheckCircle size={14} weight="fill" className="text-[#34D399]" />
+                    )}
+                  </div>
+                  <p className="text-sm font-semibold text-[#F3ECE1]">Follow @Forhanix on X</p>
                 </div>
-                <p className="text-sm font-semibold text-[#F3ECE1]">Follow @Forhanix on X</p>
               </div>
+              <a
+                href="https://x.com/Forhanix"
+                target="_blank"
+                rel="noreferrer"
+                onClick={() => setFollowedForhanix(true)}
+                className={`inline-flex items-center gap-1 rounded-xl px-3.5 py-2 text-xs font-semibold transition ${
+                  followedForhanix
+                    ? 'border border-[#34D399]/40 bg-[#34D399]/15 text-[#34D399]'
+                    : 'bg-[#F3ECE1] text-[#0D0C0B] hover:bg-[#E89B3C]'
+                }`}
+              >
+                {followedForhanix ? 'Followed' : 'Follow'}
+                <ArrowUpRight size={14} weight="bold" />
+              </a>
             </div>
-            <a
-              href="https://x.com/Forhanix"
-              target="_blank"
-              rel="noreferrer"
-              onClick={() => setFollowed(true)}
-              className={`inline-flex items-center gap-1 rounded-xl px-3.5 py-2 text-xs font-semibold transition ${
-                followed
-                  ? 'border border-[#34D399]/40 bg-[#34D399]/15 text-[#34D399]'
-                  : 'bg-[#F3ECE1] text-[#0D0C0B] hover:bg-[#E89B3C]'
-              }`}
-            >
-              {followed ? 'Followed' : 'Follow'}
-              <ArrowUpRight size={14} weight="bold" />
-            </a>
+          </div>
+
+          <div className="rounded-2xl border border-[#F3ECE1]/10 bg-[#1B1815]/90 p-3.5">
+            <div className="flex items-center justify-between gap-3">
+              <div className="flex items-center gap-3">
+                <img
+                  src="/awful-avatar.png"
+                  alt="@itsawful911"
+                  className="h-10 w-10 rounded-full border border-[#E89B3C]/40 object-cover"
+                />
+                <div>
+                  <div className="flex items-center gap-1.5">
+                    <span className="font-mono-tech text-[10px] uppercase tracking-wider text-[#9E9589]">
+                      STEP 01B
+                    </span>
+                    {followedAwful && (
+                      <CheckCircle size={14} weight="fill" className="text-[#34D399]" />
+                    )}
+                  </div>
+                  <p className="text-sm font-semibold text-[#F3ECE1]">Follow @itsawful911 on X</p>
+                </div>
+              </div>
+              <a
+                href="https://x.com/itsawful911"
+                target="_blank"
+                rel="noreferrer"
+                onClick={() => setFollowedAwful(true)}
+                className={`inline-flex items-center gap-1 rounded-xl px-3.5 py-2 text-xs font-semibold transition ${
+                  followedAwful
+                    ? 'border border-[#34D399]/40 bg-[#34D399]/15 text-[#34D399]'
+                    : 'bg-[#F3ECE1] text-[#0D0C0B] hover:bg-[#E89B3C]'
+                }`}
+              >
+                {followedAwful ? 'Followed' : 'Follow'}
+                <ArrowUpRight size={14} weight="bold" />
+              </a>
+            </div>
           </div>
         </div>
 
-        {/* Step 2: Any @Forhanix post link */}
-        <form onSubmit={handleUnlock} className="mt-4 space-y-3">
-          <div className="rounded-2xl border border-[#F3ECE1]/10 bg-[#1B1815] p-4">
+        {/* Step 2: Post link */}
+        <form onSubmit={handleUnlock} className="mt-3.5 space-y-3">
+          <div className="rounded-2xl border border-[#F3ECE1]/10 bg-[#1B1815]/90 p-4">
             <div className="flex items-center justify-between">
               <span className="font-mono-tech text-[10px] uppercase tracking-wider text-[#9E9589]">
-                STEP 02 — PASTE ANY @FORHANIX POST LINK
+                STEP 02 — PASTE POST LINK
               </span>
               <a
-                href="https://x.com/Forhanix"
+                href="https://x.com/itsawful911"
                 target="_blank"
                 rel="noreferrer"
                 className="font-mono-tech text-[10px] text-[#E89B3C] hover:underline"
@@ -148,7 +188,7 @@ export function VaultLockGate({
                 setPostUrl(e.target.value);
                 if (error) setError('');
               }}
-              placeholder="https://x.com/Forhanix/status/..."
+              placeholder="https://x.com/itsawful911/status/..."
               className="mt-2.5 w-full rounded-xl border border-[#F3ECE1]/12 bg-[#0D0C0B] px-3.5 py-2.5 font-mono-tech text-xs text-[#F3ECE1] placeholder-[#6B645C] outline-none focus:border-[#E89B3C]"
             />
           </div>
