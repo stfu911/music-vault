@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import {
   MagnifyingGlass,
   SlidersHorizontal,
@@ -10,6 +10,10 @@ import {
   Headphones,
   Radio,
   Sparkle,
+  SpeakerHigh,
+  SpeakerSlash,
+  Play,
+  Pause,
   X,
 } from '@phosphor-icons/react';
 import {
@@ -93,6 +97,34 @@ export default function App() {
   const [previewSite, setPreviewSite] = useState<MusicSite | null>(null);
   const [setupOpen, setSetupOpen] = useState(false);
   const [visibleCount, setVisibleCount] = useState(36);
+  const [bgMuted, setBgMuted] = useState(true);
+  const [videoPaused, setVideoPaused] = useState(false);
+  const bgVideoRef = useRef<HTMLVideoElement | null>(null);
+
+  const toggleBgAudio = () => {
+    const vid = bgVideoRef.current;
+    const nextMuted = !bgMuted;
+    setBgMuted(nextMuted);
+    if (vid) {
+      vid.muted = nextMuted;
+      if (!nextMuted && vid.paused) {
+        void vid.play();
+        setVideoPaused(false);
+      }
+    }
+  };
+
+  const toggleBgVideo = () => {
+    const vid = bgVideoRef.current;
+    if (!vid) return;
+    if (vid.paused) {
+      void vid.play();
+      setVideoPaused(false);
+    } else {
+      vid.pause();
+      setVideoPaused(true);
+    }
+  };
 
   const handleUnlock = () => {
     try {
@@ -143,14 +175,49 @@ export default function App() {
     []
   );
 
+  const bgLayer = (
+    <div className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-[#0D0C0B]">
+      <video
+        ref={bgVideoRef}
+        src="/bg-music.mp4"
+        autoPlay
+        loop
+        playsInline
+        muted={bgMuted}
+        className="h-full w-full object-cover opacity-55"
+      />
+      <div
+        className="absolute inset-0"
+        style={{
+          background:
+            'linear-gradient(180deg, rgba(13,12,11,0.72) 0%, rgba(13,12,11,0.58) 45%, rgba(13,12,11,0.84) 100%)',
+        }}
+      />
+    </div>
+  );
+
   if (!unlocked) {
-    return <VaultLockGate totalSites={MUSIC_CATALOG.length} onUnlock={handleUnlock} />;
+    return (
+      <div className="relative min-h-screen text-[#F3ECE1]">
+        {bgLayer}
+        <VaultLockGate
+          totalSites={MUSIC_CATALOG.length}
+          onUnlock={handleUnlock}
+          bgMuted={bgMuted}
+          videoPaused={videoPaused}
+          onToggleAudio={toggleBgAudio}
+          onToggleVideo={toggleBgVideo}
+        />
+      </div>
+    );
   }
 
   return (
-    <div className="studio-backdrop min-h-screen pb-32 text-[#F3ECE1]">
+    <div className="studio-backdrop relative min-h-screen pb-32 text-[#F3ECE1]">
+      {bgLayer}
+      <div className="relative z-10">
       {/* Sticky Studio Header */}
-      <header className="sticky top-0 z-30 border-b border-[#F3ECE1]/10 bg-[#0D0C0B]/88 backdrop-blur-xl">
+      <header className="sticky top-0 z-30 border-b border-[#F3ECE1]/12 bg-[#0D0C0B]/74 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <div className="flex min-w-0 items-center gap-3">
             <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-[#E89B3C]/35 bg-[#E89B3C]/12 text-[#E89B3C]">
@@ -172,6 +239,22 @@ export default function App() {
           </div>
 
           <div className="flex shrink-0 items-center gap-2">
+            <button
+              onClick={toggleBgAudio}
+              title={bgMuted ? 'Unmute background video' : 'Mute background video'}
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#F3ECE1]/12 bg-[#171513]/85 text-[#D7CFC4] transition hover:border-[#E89B3C]/45 hover:text-[#F3ECE1]"
+            >
+              {bgMuted ? <SpeakerSlash size={15} /> : <SpeakerHigh size={15} className="text-[#E89B3C]" />}
+            </button>
+
+            <button
+              onClick={toggleBgVideo}
+              title={videoPaused ? 'Play background video' : 'Pause background video'}
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#F3ECE1]/12 bg-[#171513]/85 text-[#D7CFC4] transition hover:border-[#E89B3C]/45 hover:text-[#F3ECE1]"
+            >
+              {videoPaused ? <Play size={14} weight="fill" /> : <Pause size={14} weight="fill" />}
+            </button>
+
             <button
               onClick={() => setSetupOpen(true)}
               className="inline-flex items-center gap-1.5 rounded-xl border border-[#E89B3C]/35 bg-[#E89B3C]/12 px-3 py-2 font-mono-tech text-[11px] font-medium text-[#E89B3C] transition hover:bg-[#E89B3C]/20"
@@ -199,7 +282,7 @@ export default function App() {
       {/* Main Content */}
       <main className="mx-auto max-w-7xl px-4 pt-8 sm:px-6 sm:pt-12">
         {/* Hero Masthead */}
-        <section className="relative overflow-hidden rounded-3xl border border-[#F3ECE1]/10 bg-[#141210]/90 p-6 sm:p-10">
+        <section className="relative overflow-hidden rounded-3xl border border-[#F3ECE1]/14 bg-[#141210]/72 p-6 backdrop-blur-xl sm:p-10">
           <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-8">
               <div className="inline-flex items-center gap-2 rounded-full border border-[#F3ECE1]/12 bg-[#1D1A17] px-3 py-1 font-mono-tech text-[10px] uppercase tracking-[0.16em] text-[#E89B3C]">
@@ -415,6 +498,7 @@ export default function App() {
       <LivePreviewModal site={previewSite} onClose={() => setPreviewSite(null)} />
       <HifiSetupDrawer open={setupOpen} onClose={() => setSetupOpen(false)} />
       <VinylRadioDock />
+      </div>
     </div>
   );
 }

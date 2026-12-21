@@ -5,17 +5,32 @@ import {
   ArrowUpRight,
   VinylRecord,
   Sparkle,
+  SpeakerHigh,
+  SpeakerSlash,
+  Play,
+  Pause,
 } from '@phosphor-icons/react';
 
 interface VaultLockGateProps {
   totalSites: number;
   onUnlock: () => void;
+  bgMuted: boolean;
+  videoPaused: boolean;
+  onToggleAudio: () => void;
+  onToggleVideo: () => void;
 }
 
 const VALID_POST_REGEX =
   /^https?:\/\/(www\.)?(x\.com|twitter\.com)\/forhanix\/status\/\d+/i;
 
-export function VaultLockGate({ totalSites, onUnlock }: VaultLockGateProps) {
+export function VaultLockGate({
+  totalSites,
+  onUnlock,
+  bgMuted,
+  videoPaused,
+  onToggleAudio,
+  onToggleVideo,
+}: VaultLockGateProps) {
   const [followed, setFollowed] = useState(false);
   const [postUrl, setPostUrl] = useState('');
   const [error, setError] = useState('');
@@ -36,17 +51,32 @@ export function VaultLockGate({ totalSites, onUnlock }: VaultLockGateProps) {
   };
 
   return (
-    <div className="studio-backdrop relative flex min-h-screen flex-col items-center justify-center px-4 py-10">
-      <div className="w-full max-w-lg rounded-3xl border border-[#F3ECE1]/14 bg-[#141210]/95 p-6 shadow-[0_30px_90px_rgba(0,0,0,0.85)] backdrop-blur-xl sm:p-8">
+    <div className="relative z-10 flex min-h-screen flex-col items-center justify-center px-4 py-10">
+      <div className="w-full max-w-lg rounded-3xl border border-[#F3ECE1]/16 bg-[#141210]/82 p-6 shadow-[0_30px_90px_rgba(0,0,0,0.85)] backdrop-blur-xl sm:p-8">
         {/* Header */}
-        <div className="flex items-center justify-between">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#E89B3C]/30 bg-[#E89B3C]/10 px-3 py-1 font-mono-tech text-[11px] font-medium uppercase tracking-[0.14em] text-[#E89B3C]">
+        <div className="flex items-center justify-between gap-2">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#E89B3C]/30 bg-[#E89B3C]/12 px-3 py-1 font-mono-tech text-[11px] font-medium uppercase tracking-[0.14em] text-[#E89B3C]">
             <VinylRecord size={14} weight="duotone" className="vinyl-spinning" />
             HI-FI VAULT // LOCKED
           </div>
-          <span className="font-mono-tech text-[11px] text-[#34D399]">
-            {totalSites} VERIFIED SITES
-          </span>
+          <div className="flex items-center gap-1.5">
+            <button
+              type="button"
+              onClick={onToggleAudio}
+              title={bgMuted ? 'Unmute background video' : 'Mute background video'}
+              className="flex h-8 w-8 items-center justify-center rounded-lg border border-[#F3ECE1]/14 bg-[#1B1815]/85 text-[#D7CFC4] transition hover:border-[#E89B3C]/50 hover:text-[#F3ECE1]"
+            >
+              {bgMuted ? <SpeakerSlash size={15} /> : <SpeakerHigh size={15} className="text-[#E89B3C]" />}
+            </button>
+            <button
+              type="button"
+              onClick={onToggleVideo}
+              title={videoPaused ? 'Play background video' : 'Pause background video'}
+              className="flex h-8 w-8 items-center justify-center rounded-lg border border-[#F3ECE1]/14 bg-[#1B1815]/85 text-[#D7CFC4] transition hover:border-[#E89B3C]/50 hover:text-[#F3ECE1]"
+            >
+              {videoPaused ? <Play size={14} weight="fill" /> : <Pause size={14} weight="fill" />}
+            </button>
+          </div>
         </div>
 
         <h1 className="font-serif-display mt-5 text-4xl leading-[1.02] text-[#F3ECE1] sm:text-5xl">
